@@ -2,7 +2,7 @@
 
 btswitch is a kernel plugin for ARK-4 that makes an internal Bluetooth audio mod on the PSP 3000 easy to use. The Wi-Fi switch picks the output (speakers or Bluetooth), and a small badge on screen shows which one is active.
 
-![btswitch on a PSP 3000](images/main.jpg)
+![btswitch settings menu on a PSP 3000 (R + START in the XMB)](images/menu.jpg)
 
 ## Features
 
@@ -17,7 +17,7 @@ btswitch is a kernel plugin for ARK-4 that makes an internal Bluetooth audio mod
 
 ![Badges](images/badges.png)
 
-![Settings menu (R + START in the XMB)](images/menu.jpg)
+![Badge in the XMB](images/badge.jpg)
 
 ## Requirements
 
