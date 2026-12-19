@@ -22,7 +22,7 @@ btswitch is a kernel plugin for ARK-4 that makes an internal Bluetooth audio mod
 ## Requirements
 
 - PSP 3000 with ARK-4 (tested on firmware 6.61, TA-095 motherboard).
-- An internal Bluetooth transmitter wired to the headphone jack, with a switch that grounds the headphone-detect line when the module is on. The hardware mod is described in [this Reddit post](REDDIT_LINK).
+- An internal Bluetooth transmitter wired to the headphone jack, with a switch that grounds the headphone-detect line when the module is on. The hardware mod is described in [this Reddit post](https://www.reddit.com/r/PSP/comments/1yoatrw/psp_3000_with_internal_bluetooth_switched_by_the/).
 
 Other PSP models and setups are untested.
 
